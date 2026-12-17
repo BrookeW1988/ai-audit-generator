@@ -38,13 +38,13 @@ Both are made up. You'll see the prep pack, the call plan, the findings and the 
 3. **Run the session.** Get them to show you, not tell you.
 4. **Say "Build my audit report"** with the transcript (and their snapshot). It writes your findings, then stops so you can check them.
 5. **Say "looks right".** It builds the report and your report email (E2).
-6. **Send it** as a PDF, or as a link (below). Then book the 30-minute walkthrough. That's where you pitch the fix.
+6. **Send it** as a PDF, or as a link (below). Then book the 30-minute walkthrough. That's where you offer your next step: training them (or their team) to make the changes, or ongoing advice.
 
 Want to change something? Say **"Change my report"**. Old versions are kept.
 
 ## Your brand sheet and your look
 
-Made your brand sheet (`my-consulting-brand.md`) with the Consulting Kit Setup skill? Keep it in your Claude Project's knowledge, or attach it, so your name, links and audit name come through. No brand sheet? It asks for the few things it needs.
+No brand sheet yet? It asks for the few things it needs, then offers to save them as `my-consulting-brand.md` so it doesn't ask again. Keep that file in your Claude Project's knowledge, or attach it, so your name, links and audit name come through.
 
 The first time you build a report, it asks for two colours and your logo, and saves them in `ai-audit/my-report-style.md` for every report after that.
 

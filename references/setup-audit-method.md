@@ -6,7 +6,7 @@ How to audit someone's existing AI setup like a proper system review: take stock
 
 ## The eight steps
 
-Steps 1 to 6 are the audit. Steps 7 and 8 are the fix, which is paid work after the audit.
+Steps 1 to 6 are the audit. Steps 7 and 8 are the fix: paid work after the audit, where the client makes the changes while you guide them, so they can look after it.
 
 | # | Step | What happens | Prompt |
 |---|---|---|---|

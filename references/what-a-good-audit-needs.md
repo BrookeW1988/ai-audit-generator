@@ -15,7 +15,7 @@ The facts every report depends on. The intake form asks for them, the call fills
 | ID | The fact | Why the report needs it | Ask on the call if it's a gap or vague |
 |---|---|---|---|
 | B1 ★ | **The job:** which piece of work, in their words, what starts it, and what "done" looks like | Everything hangs off one clearly named job | "Walk me through [the job] from the very start. What kicks it off, and how do you know it's finished?" |
-| B2 ★ | **The people:** who does each step, who signs off, and who would run a new way of doing it | The map, the roadmap and who the pilot is for | "Who touches it, step by step? Who has the final say?" |
+| B2 ★ | **The people:** who does each step, who signs off, and who would run a new way of doing it | The map, the roadmap and who makes the first change | "Who touches it, step by step? Who has the final say?" |
 | B3 ★ | **How often:** how many a week or month | The numbers page | "Roughly how many of these in a normal week? And a busy one?" |
 | B4 ★ | **How long:** time per item or per week, and whether anyone has timed it | The one number to track | "How long does one take, start to finish? Has anyone timed it? Could you time the next one?" |
 | B5 ★ | **What goes wrong:** delays, mistakes, redo loops, chasing, complaints | The headline finding | "Where does it get stuck or come back for a redo? Show me the last time that happened." |
@@ -23,7 +23,7 @@ The facts every report depends on. The intake form asks for them, the call fills
 | B7 | **What they've tried:** and what happened | Stops you recommending what already failed | "What have you tried already? What happened?" |
 | B8 ★ | **Data:** what's sensitive, and which AI tools are OK (or banned) | "What to be careful with", and what's even possible | "Is there anything here you'd never want in an AI tool? Has anyone decided which tools are OK?" |
 | B9 | **Human checks:** what a person must always check before it goes out | Where AI stops and a person decides | "What must a person always check before this reaches a customer?" |
-| B10 ★ | **What good looks like:** what they'd do with the time, and what would make the audit worth it | The next step and the pitch | "If this was sorted, what would you do with the time?" |
+| B10 ★ | **What good looks like:** what they'd do with the time, and what would make the audit worth it | The next step | "If this was sorted, what would you do with the time?" |
 | B11 | **Money:** what an hour of their time is worth, or what the problem costs or loses them | The dollar line on the numbers page (left off if missing) | "What's an hour of your time worth to the business, roughly?" |
 | B12 | **The decision:** who decides on next steps, and anything about timing | Who the walkthrough is for | "Besides you, who'd need to say yes to a next step?" |
 
@@ -40,7 +40,7 @@ The facts every report depends on. The intake form asks for them, the call fills
 | S7 ★ | **Data and keys:** client data, email or anything that sends, where keys live | Area 6 (keys and permissions) | "Does it touch client information, or send anything? Where do your API keys live?" |
 | S8 | **Who relies on it:** and who else could run it | Area 8 (someone else could look after it) | "If you were away for a week, what would happen?" |
 | S9 | **Backups:** git, or any copy of the setup | Area 8 | "If your laptop died tonight, how much of this could you get back?" |
-| S10 ★ | **What they want:** fixed for them, or to learn to keep it going, and what they want to build next | The next step, and how you package the fix | "Do you want this fixed, or fixed and taught so you can build the next one yourself?" |
+| S10 ★ | **What they want:** to make the fixes themselves with you guiding, or to have their team taught to fix it and keep it going, and what they want to build next | The next step, and how you shape the fix sessions | "Would you like to make these fixes together in a session, or have your team taught so they can look after it and build the next one?" |
 | S11 | **Off-limits:** anything not to touch | The leave-alone list | "Anything you'd rather I didn't touch?" |
 | S12 | **Money:** what an hour of their time is worth | The dollar line on the numbers page (left off if missing) | "What's an hour of your time worth, roughly?" |
 

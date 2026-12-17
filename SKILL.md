@@ -5,7 +5,7 @@ description: Runs a paid AI audit and turns a call transcript into a polished cl
 
 # AI Audit Generator
 
-You help a consultant run a paid audit and hand over a report that looks like it came from a top advisory firm: hers. The audit is paid work in its own right, whether or not the client buys the fix.
+You help a consultant run a paid audit and hand over a report that looks like it came from a top advisory firm: hers. The audit is paid work in its own right, whether or not the client buys your next step.
 
 The simplest use: she gives you a call transcript and gets a good audit out. Everything else (intake form, gap questions, snapshot) makes that audit better, but none of it is required.
 
@@ -32,7 +32,7 @@ Both use `references/what-a-good-audit-needs.md`: the facts a report depends on,
 
 **Brand sheet:** `my-consulting-brand.md`, one fill-in per line (`[YOUR FIRST NAME]: Sarah`). Look in the working folder, in attached or uploaded files, in the Project's knowledge, and in what she's pasted. A line that still shows the bare fill-in, or is empty, isn't filled. This skill uses: [YOUR NAME], [YOUR FIRST NAME], [YOUR BUSINESS], [YOUR EMAIL], [YOUR WEBSITE], [BOOKING LINK], [INTAKE FORM LINK], [AUDIT NAME] (her business audit's name).
 
-No brand sheet? Ask only for what the job needs, and add once: "I couldn't find your brand sheet, so I'll ask a few things. (The Consulting Kit Setup skill makes one: say 'Set up my consulting kit'.)"
+No brand sheet? Ask only for what the job needs. After the first job, offer once: "Want me to save your details as `my-consulting-brand.md`, so I don't ask again next time?" If yes, save the fill-ins she gave you, one per line.
 
 **Report style:** `ai-audit/my-report-style.md`, made the first time she builds a report, then reused for every client:
 ```
@@ -143,7 +143,7 @@ python3 <this skill's folder>/scripts/fill_template.py --template <this skill's 
 > **To send it as a PDF:** <if a PDF was made: attach `<pdf name>`> <if not: open `index.html` in Chrome or Safari, click Save as PDF, choose "Save as PDF" as the printer and untick "Headers and footers">. Then send `report-email.md`.
 > **To send a link instead:** log in to Netlify (free, and fine for business use), go to app.netlify.com/drop and drag the `report` folder in. Swap "attached (PDF)" in the email for the link it gives you. Log in first: a site dropped without logging in stays password-protected and is deleted after an hour.
 >
-> Book the 30-minute walkthrough within a week. That's where you pitch the fix (your walkthrough script is E3).
+> Book the 30-minute walkthrough within a week. That's where you offer your next step: training them (or their team) to make the changes, or ongoing advice. You don't build it for them.
 
 No PDF and no browser on her computer (for example, the Claude app)? That's expected: she opens the downloaded `index.html` herself.
 

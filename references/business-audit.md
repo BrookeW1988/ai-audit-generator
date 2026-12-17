@@ -37,7 +37,7 @@ These map straight onto the report sections in `report-content.md`.
 6. **Your roadmap:** now, next, later. Keep it to their pace. A nervous owner wants "start small".
 7. **The one number we'll track:** one simple metric measured before anything changes (hours on the task, cost per month, response time). Where it sits today. It's what proves the win later, and it becomes the case study.
 8. **The numbers, on one page (the ROI one-pager):** the problem in a number, what that costs a year, what fixing it frees up, and the maths shown in one line. One real number beats three pages of explanation.
-9. **Next step:** book the 30-minute walkthrough. The pilot gets pitched on that call, not in the report.
+9. **Next step:** book the 30-minute walkthrough. The consultant offers her next step on that call (training them or their team to make the changes, or ongoing advice), not in the report. Never offer to build it for them.
 
 ## Voice
 
